@@ -10,7 +10,14 @@ images/
 # Reformatting Default Images
 To reformat the generated h5 images: 
 ```bash
-./scripts/reformat-h5-sh-err-out.sh images/preprocessed_images/
+./scripts/reformat-h5-sh-err-out.sh images/peaks/
 ```
-where preprocessed_iamges is the raw generated h5 directory. 
+where peaks is the raw generated h5 directory. 
+
+Note that preprocessed_images is not unused folder.
+
+To process the images and create labels:
+```python
+python cnn/src/process_images.py
+```
 
