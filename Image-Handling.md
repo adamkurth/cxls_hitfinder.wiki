@@ -21,3 +21,4 @@ To process the images and create labels:
 python cnn/src/process_images.py
 ```
 
+This will populate the folders `images/processed_images` and `images/labels`.
