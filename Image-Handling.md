@@ -8,13 +8,8 @@ images/
 - processed_images/
 
 # Reformatting Default Images
-./
+'''
+./scripts/preprocessed_images
+'''
+where preprocessed images are the raw generated h5 files. 
 
-
-- project-directory/
-  - subdir1/
-    - file1.txt
-    - file2.txt
-  - subdir2/
-    - file3.txt
-  - file-in-root.txt
