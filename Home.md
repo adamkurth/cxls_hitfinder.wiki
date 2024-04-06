@@ -1,5 +1,3 @@
-Welcome to the cxls_hitfinder wiki!
-
 Enhancing X-ray Crystallography Analysis Through Deep Learning at the Compact X-ray Light Source (CXLS), Arizona State University
 
 Kurth, A. M.1, Everett, E.1, Botha, S.1,2
